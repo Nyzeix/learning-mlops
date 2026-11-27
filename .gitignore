@@ -225,3 +225,5 @@ __marimo__/
 mlflow.db
 mlruns/
 mlartifacts/
+
+data/*
