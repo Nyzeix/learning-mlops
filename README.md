@@ -58,3 +58,6 @@ Lien vers l'exécution source, RMSE.
 
 5. Alias champion
 ![Alias champion sur la V2 (lancé plusiurs fois de mon côté)](captures/2026-11-27_16-40-54.png)
+
+## Exercice 12
+L'ensemble de l'exercice 12 est dans le fichier [06-champion-challenger.ipynb](/workspaces/learning-mlops/notebooks/06-champion-challenger.ipynb)
